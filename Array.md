@@ -55,7 +55,10 @@ Here, the callback function containing a console.log() method will be executed 5
 
 **Array Method .filter()**
 The .filter() method executes a callback function on each element in an array. The callback function for each of the elements must return either true or false. The returned array is a new array with any elements for which the callback function returns true.
-
+`
+console.log([1,2,3].filter(element => element > 2));
+console.log([1,2,3].filter(function(element){return element > 2 }));
+`
 
 **Array Method .map()**
 The .map() method executes a callback function on each element in an array. It returns a new array made up of the return values from the callback function.
