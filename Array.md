@@ -50,7 +50,11 @@ It takes a callback function with two parameters (accumulator, currentValue) as 
 **Array Method .forEach()**
 The .forEach() method executes a callback function on each of the elements in an array in order.
 
-Here, the callback function containing a console.log() method will be executed 5 times, once for each element.
+`
+const copyItems = [];
+[1,2,3].forEach(element=>copyItems.push(element/2));
+console.log(copyItems);
+`
 
 
 **Array Method .filter()**
