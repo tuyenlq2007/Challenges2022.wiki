@@ -1,4 +1,4 @@
-insertion sort
+**insertion sort**
 #javascript 
 
 `
@@ -18,7 +18,7 @@ const insertionsort = (nums) => {
 
 console.log(insertionsort([3,4,2,17]));
 `
-Sort an array of strings alphabetically
+**Sort an array of strings alphabetically**
 
 `
 const insertionsort = (strs) => {
@@ -38,6 +38,6 @@ console.log(insertionsort(['z','a','b','c']));
 `
 
 
-Get nth element of array
-Get last n elements of an array
+**Get nth element of array**
+**Get last n elements of an array**
 
