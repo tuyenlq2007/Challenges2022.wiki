@@ -41,23 +41,23 @@ console.log(insertionsort(['z','a','b','c']));
 **Get nth element of array**
 **Get last n elements of an array**
 
-****Array Method .reduce()
+**Array Method .reduce()**
 The .reduce() method iterates through an array and returns a single value.
 
 It takes a callback function with two parameters (accumulator, currentValue) as arguments. On each iteration, accumulator is the value returned by the last iteration, and the currentValue is the current element. Optionally, a second argument can be passed which acts as the initial value of the accumulator.
 
 
-****Array Method .forEach()
+**Array Method .forEach()**
 The .forEach() method executes a callback function on each of the elements in an array in order.
 
 Here, the callback function containing a console.log() method will be executed 5 times, once for each element.
 
 
-****Array Method .filter()
+**Array Method .filter()**
 The .filter() method executes a callback function on each element in an array. The callback function for each of the elements must return either true or false. The returned array is a new array with any elements for which the callback function returns true.
 
 
-****Array Method .map()
+**Array Method .map()**
 The .map() method executes a callback function on each element in an array. It returns a new array made up of the return values from the callback function.
 
 The original array does not get altered, and the returned array may contain different elements than the original array.
