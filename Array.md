@@ -5,7 +5,7 @@ insertion sort
 const insertionsort = (nums) => {
   for (let i = 1; i < nums.length; i++) {
     let j = i - 1
-    let position = nums[i]`
+    let position = nums[i]
     while (j >= 0 && nums[j] > position) {
       //move larger number to right
       nums[j+1]=nums[j]
