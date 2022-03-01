@@ -1,23 +1,22 @@
 insertion sort
 #javascript 
 
-`
-const insertionsort = (nums) => {
-  for (let i = 1; i < nums.length; i++) {
-    let j = i - 1
-    let position = nums[i]
-    while (j >= 0 && nums[j] > position) {
-      //move larger number to right
-      nums[j+1]=nums[j]
-      j--
-    }
-    nums[j+1] = position
-  }
-  return nums
-} 
+`const insertionsort = (nums) => {`
+  `for (let i = 1; i < nums.length; i++) {`
+    `let j = i - 1`
+    `let position = nums[i]`
+    `while (j >= 0 && nums[j] > position) {`
+      `//move larger number to right`
+      `nums[j+1]=nums[j]`
+      `j--`
+    `}`
+    `nums[j+1] = position`
+  `}`
+  `return nums`
+`} `
 
-console.log(insertionsort([3,4,2,17]));
-`
+`console.log(insertionsort([3,4,2,17]));`
+
 Sort an array of strings alphabetically
 
 `
