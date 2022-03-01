@@ -68,3 +68,10 @@ console.log([1,2,3].filter(function(element){return element > 2 }));
 The .map() method executes a callback function on each element in an array. It returns a new array made up of the return values from the callback function.
 
 The original array does not get altered, and the returned array may contain different elements than the original array.
+
+`
+const copyItems = [];
+[1,2,3].map(element => copyItems.push(element))
+console.log(copyItems);
+
+`
