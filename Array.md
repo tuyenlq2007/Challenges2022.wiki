@@ -75,3 +75,8 @@ const copyItems = [];
 console.log(copyItems);
 
 `
+
+**Array to string**
+var me=''; 
+['1','2','3'].forEach(element=>me=me+element); 
+console.log(me);
