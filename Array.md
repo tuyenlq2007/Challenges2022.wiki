@@ -115,7 +115,7 @@ arrayOfNumber.forEach(num=>num%2===0 ? stringOfa=stringOfa+'-'+num : stringOfa )
 console.log(stringOfa.slice(1))
 
 
-**partition in quick sort**
+**partition in quick sort: start at low at swap large to low postion**
 
 function partition(A, low, high){
   let pivot = A[high];
